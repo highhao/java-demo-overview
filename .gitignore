@@ -1,0 +1,23 @@
+.maven-cache/
+.pdf-tools/
+pdf-page-*.png
+
+# 本機環境與私密憑證，不提交至 Git。
+.env
+.env.*
+*.local.env
+.pgpass
+*.p12
+*.pfx
+*.jks
+*.key
+*.pem
+application-*-local.yml
+application-*-local.yaml
+application-secret*.yml
+application-secret*.yaml
+
+# Q1 與 Q2 各自維護獨立 Git，不納入此導覽倉庫。
+/Q1/
+/Q2/
+/Q1_Q2_車險風格與職責審查.md
